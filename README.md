@@ -145,3 +145,7 @@ This repo is a list only; it contains no model weights. All models belong to the
 - **Download sizes, context and tags**: [Ollama library](https://ollama.com/library)
 - **Gemma phone build**: memory from the Gemma docs; file sizes from [penchan.co](https://penchan.co/en/ai/gemma-4/)
 - **Memory estimates and device fit**: mine, not benchmarked
+
+---
+
+<a href="https://thompsonaxiomata.com/"><img src="https://raw.githubusercontent.com/thompson-axiomata/w3id-publisher/main/.github/brand-mark.svg" width="26" alt="Thompson Axiomata logo"></a> Made by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Ontology Atlas](https://thompsonaxiomata.com/atlas/) · [Learn](https://learn.thompsonaxiomata.com/)
