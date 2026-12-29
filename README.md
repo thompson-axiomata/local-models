@@ -74,3 +74,15 @@ ollama run qwen3.5:9b-q4_K_M
 ```
 
 Phones: [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) for Gemma, or [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) for GGUF files.
+
+## Sources and credits
+
+This repo is a list only; it contains no model weights. All models belong to their creators and are covered by their own licenses.
+
+- **Qwen**: Alibaba Cloud, [Qwen on Hugging Face](https://huggingface.co/Qwen)
+- **Gemma**: Google DeepMind, [Gemma docs](https://ai.google.dev/gemma/docs/core)
+- **Llama**: Meta, [Llama 3.2 announcement](https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/)
+- **Phi**: Microsoft, [Phi-4-mini announcement](https://azure.microsoft.com/en-us/blog/empowering-innovation-the-next-generation-of-the-phi-family/)
+- **Download sizes, context and tags**: [Ollama library](https://ollama.com/library)
+- **Gemma phone build**: memory from the Gemma docs; file sizes from [penchan.co](https://penchan.co/en/ai/gemma-4/)
+- **Memory estimates and device fit**: mine, not benchmarked
